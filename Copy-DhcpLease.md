@@ -7,12 +7,12 @@ Copies DHCP leases from one server to another.
 
 ### ByCredential (Default)
 ```
-Copy-DhcpLease [-FromServer] <String> [[-ToServer] <String>] [[-ScopeId] <IPAddress[]>] [-ExcludeReservations] [-ToCredential <PSCredential>] [-FromCredential <PSCredential>] [-WhatIf] [-Confirm] [<CommonParameters>]
+Copy-DhcpLease [-FromServer] <String> [[-ToServer] <String>] [[-ScopeId] <IPAddress[]>] [-ExcludeReservations] [-ToCredential <PSCredential>] [-FromCredential <PSCredential>] [<CommonParameters>]
 ```
 
 ### ByCimSession
 ```
-Copy-DhcpLease [[-ToCimSession] <CimSession>] [[-FromCimSession] <CimSession>] [[-ScopeId] <IPAddress[]>] [-ExcludeReservations] [-WhatIf] [-Confirm] [<CommonParameters>]
+Copy-DhcpLease [[-ToCimSession] <CimSession>] [[-FromCimSession] <CimSession>] [[-ScopeId] <IPAddress[]>] [-ExcludeReservations] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -158,8 +158,13 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ### None
 
+
 ## RELATED LINKS
 
-[MS Docs - AddLease](https://docs.microsoft.com/en-us/powershell/module/dhcpserver/add-dhcpserverv4lease)
+[Add-DhcpServerv4Lease](https://docs.microsoft.com/en-us/powershell/module/dhcpserver/add-dhcpserverv4lease)
 
-[MS Docs - AddReservation](https://docs.microsoft.com/en-us/powershell/module/dhcpserver/add-dhcpserverv4reservation)
+[Add-DhcpServerv4Reservation](https://docs.microsoft.com/en-us/powershell/module/dhcpserver/add-dhcpserverv4reservation)
+
+[Get-DhcpServerv4Lease](https://docs.microsoft.com/en-us/powershell/module/dhcpserver/get-dhcpserverv4lease)
+
+[Get-DhcpServerv4Reservation](https://docs.microsoft.com/en-us/powershell/module/dhcpserver/get-dhcpserverv4reservation)
