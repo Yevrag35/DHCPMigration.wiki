@@ -7,16 +7,16 @@ Copies DHCP server option values from one server to another.
 
 ### ByCredential (Default)
 ```
-Copy-DhcpServerOptionValue [-ToServer] <String> [-FromServer] <String> [[-OptionId] <Int32[]>] [-ToCredential <PSCredential>] [-FromCredential <PSCredential>] [<CommonParameters>]
+Copy-DhcpServerOptionValue [-ToServer] <String> [-FromServer] <String> [[-OptionId] <Int32[]>] [-OverwriteExisting] [-ToCredential <PSCredential>] [-FromCredential <PSCredential>] [<CommonParameters>]
 ```
 
 ### ByCimSession
 ```
-Copy-DhcpServerOptionValue [[-ToCimSession] <CimSession>] [[-FromCimSession] <CimSession>] [[-OptionId] <Int32[]>] [<CommonParameters>]
+Copy-DhcpServerOptionValue [[-ToCimSession] <CimSession>] [[-FromCimSession] <CimSession>] [[-OptionId] <Int32[]>] [-OverwriteExisting] [<CommonParameters>]
 ```
 
 ## DESCRIPTION
-Sets the destination's server option values with the values from the source DHCP server.  An error is thrown if the destination does not contain the OptionId definition.  By default, if the destination has a value for a given OptionId, the incoming value is ignored.  This behavior can be overridden with the '-OverwriteExisting' switch.
+Sets the destination's server option values with the values from the source DHCP server.  An error is thrown if the destination does not contain the OptionId definition.  By default, if the destination has a value for a given OptionId, the incoming value is ignored.  This behavior can be overridden with the '-OverwriteValues' switch.
 
 ## EXAMPLES
 
@@ -45,7 +45,7 @@ Aliases: t , to
 Required: true
 Position: 0
 Default Value: 
-Pipeline Input: False
+Pipeline Input: false
 ```
 
 ### FromServer
@@ -59,7 +59,7 @@ Aliases: f , from
 Required: true
 Position: 1
 Default Value: 
-Pipeline Input: False
+Pipeline Input: false
 ```
 
 ### OptionId
@@ -72,6 +72,20 @@ Aliases: id
 
 Required: false
 Position: 2
+Default Value: 
+Pipeline Input: false
+```
+
+### OverwriteExisting
+Specifies if the copy process finds that the destination DHCP server has an existing value set for a particular OptionId, it will be overridden with the incoming value.
+
+```yaml
+Type: SwitchParameter
+Parameter Sets: (All)
+Aliases: 
+
+Required: false
+Position: named
 Default Value: 
 Pipeline Input: False
 ```
@@ -87,7 +101,7 @@ Aliases: toc
 Required: false
 Position: named
 Default Value: 
-Pipeline Input: False
+Pipeline Input: false
 ```
 
 ### FromCredential
@@ -101,7 +115,7 @@ Aliases: froc
 Required: false
 Position: named
 Default Value: 
-Pipeline Input: False
+Pipeline Input: false
 ```
 
 ### ToCimSession
@@ -115,7 +129,7 @@ Aliases: tcim
 Required: false
 Position: 0
 Default Value: 
-Pipeline Input: False
+Pipeline Input: false
 ```
 
 ### FromCimSession
@@ -129,7 +143,7 @@ Aliases: fcim
 Required: false
 Position: 1
 Default Value: 
-Pipeline Input: False
+Pipeline Input: false
 ```
 
 ### \<CommonParameters\>
