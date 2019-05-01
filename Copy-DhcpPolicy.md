@@ -195,8 +195,8 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 [Add-DhcpServerv4PolicyIPRange](https://docs.microsoft.com/en-us/powershell/module/dhcpserver/add-dhcpserverv4policyiprange)
 
-[Set-DhcpServerv4Policy](https://docs.microsoft.com/en-us/powershell/module/dhcpserver/set-dhcpserverv4policy)
-
 [Get-DhcpServerv4Policy](https://docs.microsoft.com/en-us/powershell/module/dhcpserver/get-dhcpserverv4policy)
 
 [Get-DhcpServerv4PolicyIPRange](https://docs.microsoft.com/en-us/powershell/module/dhcpserver/get-dhcpserverv4policyiprange)
+
+[Set-DhcpServerv4Policy](https://docs.microsoft.com/en-us/powershell/module/dhcpserver/set-dhcpserverv4policy)
