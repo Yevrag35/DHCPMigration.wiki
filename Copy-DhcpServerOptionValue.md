@@ -16,7 +16,7 @@ Copy-DhcpServerOptionValue [[-ToCimSession] <CimSession>] [[-FromCimSession] <Ci
 ```
 
 ## DESCRIPTION
-Sets the destination's server option values with the values from the source DHCP server.  An error is thrown if the destination does not contain the OptionId definition.  By default, if the destination has a value for a given OptionId, the incoming value is ignored.  This behavior can be overridden with the '-OverwriteValues' switch.
+Sets the destination's server option values with the values from the source DHCP server.  An error is thrown if the destination does not contain the OptionId definition.  By default, if the destination has a value for a given OptionId, the incoming value is ignored.  This behavior can be overridden with the '-OverwriteExisting' switch.
 
 ## EXAMPLES
 
