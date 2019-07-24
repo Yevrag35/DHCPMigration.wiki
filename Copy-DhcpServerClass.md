@@ -1,5 +1,3 @@
-# Copy-DhcpServerClass
-
 ## SYNOPSIS
 Copies DHCP user/vendor classes from one server to another.
 
