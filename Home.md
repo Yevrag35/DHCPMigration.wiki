@@ -6,6 +6,8 @@ Here are the functions' KBs:
 
 [[Copy-DhcpScope]]
 
+[[Copy-DhcpServerClass]]
+
 [[Copy-DhcpServerOptionDefinition]]
 
 [[Copy-DhcpServerOptionValue]]
